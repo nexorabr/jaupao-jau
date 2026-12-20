@@ -1,0 +1,132 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Padaria Pão da Vida · Jaú</title><meta name="description" content="Padaria Pão da Vida, Rua Edgard Ferraz, 219, Jaú. Veja a vitrine e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--esp:#241812;--esp2:#33231a;--pedra:#b9a594;--pedra2:#e9dfd3;--crosta:#e0a02e;--cast:#6b3f1f;--creme:#f6efe5;--pad:clamp(20px,5vw,64px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 Karla,sans-serif;background:var(--creme);color:var(--esp);padding:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.08}
+a{color:inherit}
+section,footer{padding:clamp(56px,9vw,104px) var(--pad)}
+.in{max-width:1180px;margin:0 auto}
+.lab{font:700 13px/1 Karla;letter-spacing:.18em;text-transform:uppercase;color:var(--cast);margin-bottom:18px;display:block}
+.dk{background:var(--esp);color:var(--creme)}.dk .lab{color:var(--crosta)}
+.btn{display:inline-block;background:var(--crosta);color:var(--esp);font-weight:700;padding:15px 26px;text-decoration:none;border-radius:3px;min-height:48px}
+.btn.o{background:transparent;color:var(--creme);box-shadow:inset 0 0 0 2px var(--pedra)}
+h2{font-size:clamp(30px,5vw,52px);margin-bottom:14px}
+.sub{max-width:56ch;margin-bottom:40px;opacity:.9}
+/* topo */
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--esp);color:var(--creme);padding:0}
+.hero .ph{order:-1;aspect-ratio:4/3;overflow:hidden}.hero .ph img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:36px var(--pad) 56px;position:relative}
+.hero h1{font-size:clamp(40px,11vw,92px);margin:10px 0 18px}
+.hero h1 span{display:block;color:var(--crosta)}
+.hero p{max-width:44ch;margin-bottom:26px;color:var(--pedra2)}
+.hero .bt{display:flex;flex-wrap:wrap;gap:12px}
+.skyline{display:block;width:100%;max-width:420px;margin-bottom:6px;color:var(--pedra)}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(100vh,820px)}.hero .ph{order:2;aspect-ratio:auto}.hero .tx{align-self:center;padding:72px var(--pad)}}
+/* faixa */
+.faixa{background:var(--pedra);padding:28px var(--pad);color:var(--esp)}
+.faixa .in{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:center;justify-content:space-between}
+.faixa b{font:400 44px/1 'Yeseva One'}.faixa span{font-weight:500}
+/* vitrine */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border-radius:4px;overflow:hidden;display:flex;flex-direction:column;min-width:0;box-shadow:0 1px 0 rgba(36,24,18,.12)}
+.card .pic{aspect-ratio:4/5}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:14px 14px 18px;display:flex;flex-direction:column;flex:1;gap:6px}
+.cb h3{font-size:21px}.cb p{font-size:15px;color:#4a392f;flex:1}
+.ped{margin-top:8px;font-weight:700;color:var(--esp);background:var(--crosta);text-align:center;padding:12px;border-radius:3px;text-decoration:none;min-height:48px;display:flex;align-items:center;justify-content:center}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.cb h3{font-size:24px}}
+/* loja */
+.loja .gd{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+.loja .pic{aspect-ratio:16/10;overflow:hidden;border-radius:4px}.loja .pic img{width:100%;height:100%;object-fit:cover}
+.loja .fr{font:400 clamp(26px,4.4vw,44px)/1.2 'Yeseva One';margin:28px 0}
+.loja .pic.l{aspect-ratio:4/5}
+.loja .pair{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:900px){.loja .pair{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.loja p{color:var(--pedra2);max-width:52ch}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g .pic{aspect-ratio:1/1;overflow:hidden;border-radius:3px}.g .pic img{width:100%;height:100%;object-fit:cover}
+.g0{grid-column:1/-1}.g0 .pic{aspect-ratio:16/9}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.g0{grid-column:span 2}.g0 .pic{aspect-ratio:auto;height:100%}}
+/* depoimentos */
+.revs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.rv{background:var(--pedra2);padding:26px;border-radius:4px;min-width:0}
+.st{color:#8a5a12;letter-spacing:.2em;font-size:20px;margin-bottom:10px}
+.rv blockquote{font-size:17px;margin-bottom:16px}.rv figcaption{font-weight:700;font-size:14px;color:var(--cast)}
+@media(min-width:900px){.revs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* pedido */
+[data-pedido]{background:var(--esp2);padding:clamp(22px,4vw,40px);border-radius:4px;max-width:760px}
+[data-pedido] fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:22px}
+[data-pedido] legend{font:400 24px 'Yeseva One';margin-bottom:14px}
+[data-pedido] label:has(input[type=checkbox]){background:var(--esp);padding:12px 14px;border-radius:3px;box-shadow:inset 0 0 0 1.5px #5a4538;display:flex;align-items:center}
+[data-pedido] label:has(input[type=checkbox]:checked){background:var(--crosta);color:var(--esp);font-weight:700;box-shadow:none}
+[data-pedido] label:has(:focus-visible){outline:3px solid var(--pedra2);outline-offset:2px}
+[data-pedido] input[type=text]{background:var(--esp);color:var(--creme);border:0;box-shadow:inset 0 0 0 1.5px #5a4538;padding:12px 14px;border-radius:3px;margin:8px 0 18px}
+[data-pedido] [data-msg]{background:var(--esp);padding:14px;border-radius:3px;margin-bottom:18px;color:var(--pedra2);font-size:15px}
+[data-pedido]>label[for]{font-weight:700}
+/* duvidas */
+.dv{max-width:820px}
+details{border-bottom:1.5px solid #cdbba8}summary{font:400 21px 'Yeseva One';padding:16px 0}
+details p{padding:0 0 20px;max-width:60ch}
+/* horario */
+.hor{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%;max-width:460px}
+.hor td{padding:11px 0;border-bottom:1px solid #4a372b}.hor td+td{text-align:right;font-weight:700}
+.hor address{font-style:normal;font-size:19px;margin-bottom:22px}
+@media(min-width:900px){.hor{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer{background:#150e0a;color:var(--pedra);padding-top:32px;padding-bottom:110px;font-size:14px}
+.fix{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;transform:translateY(170%);transition:transform .4s;text-align:center}
+.fix.on{transform:none}
+@media(min-width:900px){.fix{display:none}footer{padding-bottom:32px}}
+@media(prefers-reduced-motion:reduce){.fix{transition:none}}
+@media(max-width:859px){.card{grid-column:1/-1}}@media(min-width:860px){:has(>.card){grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><symbol id="esq" viewBox="0 0 420 120"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M10 112H410M24 112V40H196V24H224V40H396V112M24 52H396M24 40Q110 22 196 24M396 40Q310 22 224 24"/><path d="M48 62v34M84 62v34M120 62v34M156 62v34M264 62v34M300 62v34M336 62v34M372 62v34M200 62v50M220 62v50M200 74H220"/></g></symbol></svg>
+<header class="hero">
+<div class="ph" data-entra="foto"><div class="pic" style="height:100%"><img src="img/fachada-1.jpg" alt="Fachada da Padaria Pão da Vida, prédio de esquina com janelas altas e toldos" width="1024" height="683"></div></div>
+<div class="tx"><svg class="skyline" viewBox="0 0 420 120" aria-hidden="true" data-abre="0"><use href="#esq"/></svg>
+<span class="lab" data-abre="1" style="color:var(--crosta)">Rua Edgard Ferraz, 219 · Jaú</span>
+<h1 data-abre="2">Padaria <span>Pão da Vida</span></h1>
+<p data-abre="3">Pães, doces e salgados na esquina da Edgard Ferraz. Veja o que está na vitrine e peça pelo WhatsApp.</p>
+<div class="bt" data-cta-topo data-abre="4"><a data-btn data-botao-topo class="btn" href="#pedido">Monte o seu pedido</a><a data-btn class="btn o" href="#vitrine">Ver a vitrine</a></div></div>
+</header>
+<div class="faixa"><div class="in"><div><b>4,6</b> <span>nota no Google</span></div><span>258 avaliações de clientes</span><span>Aberto de segunda a domingo</span></div></div>
+<section id="vitrine"><div class="in"><span class="lab">Na vitrine</span><h2>O que sai do balcão</h2><p class="sub">Toque em “Pedir este” e a conversa já abre no WhatsApp com o item escolhido.</p><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/choc-1.jpg" alt="Pãozinhos com chocolate" loading="lazy"></div><div class="cb"><h3>Pãozinhos com chocolate</h3><p>Empilhados, com cobertura de chocolate e castanhas por cima.</p><a data-btn class="ped" href="https://wa.me/5514991156029?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%3A%20P%C3%A3ozinhos%20com%20chocolate%20e%20castanhas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tranca-1.jpg" alt="Pão trançado" loading="lazy"></div><div class="cb"><h3>Pão trançado</h3><p>Trançado dourado, com gergelim por cima.</p><a data-btn class="ped" href="https://wa.me/5514991156029?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%3A%20P%C3%A3o%20tran%C3%A7ado.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/sand-1.jpg" alt="Sanduíche no pão francês" loading="lazy"></div><div class="cb"><h3>Sanduíche no pão francês</h3><p>Pão francês, presunto, queijo, salada e uma cereja no topo.</p><a data-btn class="ped" href="https://wa.me/5514991156029?text=Oi%2C%20P%C3%A3o%20da%20Vida%21%20Vim%20pelo%20site%20e%20quero%3A%20Sandu%C3%ADche%20no%20p%C3%A3o%20franc%C3%AAs.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></div></section>
+<section class="dk loja"><div class="in"><span class="lab">A casa</span><h2>Um prédio de esquina, dois andares</h2>
+<p class="fr" data-palavras>Janelas altas, platibanda no alto e a porta aberta para a esquina.</p>
+<div class="pair"><div data-entra="foto"><div class="pic"><img src="img/teto.jpg" alt="Salão com lâmpadas no teto e arandelas antigas na parede" loading="lazy"></div></div>
+<div><div data-entra="foto"><div class="pic" style="aspect-ratio:4/5"><img src="img/fachada-2.jpg" alt="Esquina da padaria vista da rua" loading="lazy"></div></div></div></div>
+<p style="margin-top:26px">Por dentro, o salão tem arandelas de ferro na parede e janelas grandes para a rua. Na Rua Edgard Ferraz, 219, em Jaú.</p></div></section>
+<section><div class="in"><span class="lab">Galeria</span><h2>Um pouco do dia a dia</h2><p class="sub">Fachada, salão e o que está no balcão.</p><div class="gal"><figure class="g g0" data-entra="foto"><div class="pic"><img src="img/fachada-4.jpg" alt="Fachada, janelas altas e platibanda" loading="lazy"></div></figure><figure class="g g1" data-entra="foto"><div class="pic"><img src="img/lustre.jpg" alt="Arandelas antigas na parede do salão" loading="lazy"></div></figure><figure class="g g2" data-entra="foto"><div class="pic"><img src="img/fachada-3.jpg" alt="Entrada com toldos na esquina" loading="lazy"></div></figure><figure class="g g3" data-entra="foto"><div class="pic"><img src="img/choc-2.jpg" alt="Chocolate e castanhas" loading="lazy"></div></figure><figure class="g g4" data-entra="foto"><div class="pic"><img src="img/cereja.jpg" alt="Cereja sobre o sanduíche" loading="lazy"></div></figure></div></div></section>
+<section style="background:var(--pedra);"><div class="in"><span class="lab" style="color:var(--esp)">Depoimentos</span><h2>Quem deu 5 estrelas</h2><p class="sub">Palavras de clientes no Google.</p><div class="revs"><figure class="rv" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>O café da manhã nesta padaria é delicioso. Saio da academia e já tomo meu cafezinho lá. A vitrine de doces dá para comer com os olhos. Só tem delícia.</blockquote><figcaption>Dorameira D. · no Google</figcaption></figure><figure class="rv" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Padaria no centro de Jaú sp excelente, atendimento, maravilhoso café, saboroso pão e salgados, todos muito bem feitos na hora, atendimento rápido educado gostei muito, super recomendo pra um café rápido até um lanche mais demorado lugar aconchegante e preço acessível.</blockquote><figcaption>Simone F. · no Google</figcaption></figure><figure class="rv" data-entra="sobe"><div class="st" aria-label="5 estrelas">★★★★★</div><blockquote>Gosto bastante de passar na Padaria Pão da Vida em Jaú. O ambiente é bem agradável e limpo, ideal tanto para um café rápido no balcão quanto para sentar com calma. O pão na chapa e os salgados estão sempre fresquinhos, e a variedade de doces na vitrine chama a atenção.</blockquote><figcaption>Tarcísio S. · no Google</figcaption></figure></div></div></section>
+<section class="dk" id="pedido"><div class="in"><span class="lab">Pedido</span><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer, a mensagem se escreve sozinha e você envia no WhatsApp.</p>
+<form data-pedido="5514991156029" data-oi="Oi, Pão da Vida! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="pãozinhos com chocolate" checked>Pãozinhos com chocolate</label>
+<label><input type="checkbox" value="pão trançado">Pão trançado</label>
+<label><input type="checkbox" value="pão francês">Pão francês</label>
+<label><input type="checkbox" value="sanduíche">Sanduíche</label>
+<label><input type="checkbox" value="doces">Doces</label>
+<label><input type="checkbox" value="salgados">Salgados</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Pão da Vida! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5514991156029" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="in dv"><span class="lab">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens em “Monte o seu pedido” ou toque em “Pedir este” em qualquer item da vitrine. A conversa abre no WhatsApp da padaria.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores são passados na conversa do WhatsApp. Pergunte no WhatsApp.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp se a entrega chega até o seu endereço.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 6h às 19h. Domingo, das 6h às 12h.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim. A padaria fica na Rua Edgard Ferraz, 219, em Jaú, num prédio de esquina.</p></details></div></section>
+<section class="dk"><div class="in hor"><div><span class="lab">Horário e endereço</span><h2>Venha tomar um café</h2><address>R. Edgard Ferraz, 219<br>Jaú, SP · 17201-440</address><a data-btn class="btn" href="https://wa.me/5514991156029" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<table><tr><td>Segunda a sexta</td><td>6h às 19h</td></tr><tr><td>Sábado</td><td>6h às 19h</td></tr><tr><td>Domingo</td><td>6h às 12h</td></tr></table></div></section>
+<footer>Padaria Pão da Vida · Rua Edgard Ferraz, 219 · Jaú, SP</footer>
+<a data-btn class="btn fix" id="fix" href="#pedido">Monte o seu pedido</a>
+<script src="kit.js" defer></script>
+<script>addEventListener("scroll",()=>document.getElementById("fix").classList.toggle("on",scrollY>600),{passive:true})</script>
+</body></html>
